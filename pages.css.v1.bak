@@ -1,0 +1,32 @@
+/*
+  装飾用のCSS（Home・Blog・Aboutの3ページだけで読み込む）
+  global.css には触らない。このファイルと、各ページの import の1行を消せば元に戻る。
+*/
+
+/* アクセントの色（ここを変えれば全体の色が変わる） */
+:root {
+  --deco-accent: #0F6E56;       /* 青緑：線・リンクなど */
+  --deco-accent-dark: #085041;  /* 濃い青緑：色付きの背景の上の文字 */
+  --deco-accent-light: #E1F5EE; /* 薄い青緑：背景 */
+}
+
+/* 1. 表：マス目の線をやめて横線だけにし、外枠の角を丸める。見出しの行は薄い青緑 */
+main .table-wrap table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid rgb(var(--gray-light));
+  border-radius: 8px;
+  overflow: hidden;
+}
+main .table-wrap table th,
+main .table-wrap table td {
+  border: none;
+  border-bottom: 1px solid rgb(var(--gray-light));
+}
+main .table-wrap table tr:last-child td {
+  border-bottom: none;
+}
+main .table-wrap table th {
+  background: var(--deco-accent-light);
+  color: var(--deco-accent-dark);
+}

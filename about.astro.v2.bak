@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/BlogPost.astro';
+---
+
+<Layout
+	title="About：このブログについて"
+	description="インフラの構築・運用に約15年携わってきた筆者が、Linux・Ansible・Terraformなどの仕組みを検証環境で確かめた内容と、エンジニアの思考・キャリアについて書いているブログです。"
+	pubDate={new Date('2026-11-28')}
+>
+	<h2>書いている人</h2>
+	<p>
+		インフラの構築・運用に約15年携わってきました。サーバーやネットワーク、自動化の現場で積んできた経験をもとに、このブログを書いています。
+	</p>
+
+	<h2>このブログで書いていること</h2>
+	<ul>
+		<li>
+			<strong>インフラ関連</strong>：Linux・Ansible・Terraformなどの「仕組み」と、自動化・運用の設計。
+		</li>
+		<li>
+			<strong>エンジニアキャリア関連／ポエム</strong>：エンジニアとして現場で価値を発揮するための「思考・戦略・キャリア」。
+		</li>
+		<li>
+			<strong>プログラミング</strong>：Java／Struts2を使った、画面設計から実装までの学び。
+		</li>
+	</ul>
+	<p>
+		カテゴリごとのシリーズは<a href="/">Home</a>で、全記事は<a href="/blog/">記事一覧</a>でご覧いただけます。
+	</p>
+
+	<h2>書き方の方針</h2>
+	<ul>
+		<li>検証環境で実際に動かして確かめた内容をもとに書きます。</li>
+		<li>実際に確かめたこと（実測）と、見込みや推測は、分けて書きます。</li>
+		<li>情報が古くなった記事は、見直して更新します。</li>
+	</ul>
+
+	<h2>他の発信先</h2>
+	<ul>
+		<li><a href="https://qiita.com/juehara-crypto">Qiita（juehara-crypto）</a></li>
+		<li><a href="https://github.com/juehara-crypto">GitHub（juehara-crypto）</a></li>
+	</ul>
+</Layout>

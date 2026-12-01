@@ -18,7 +18,7 @@ relatedSeries: ''
 >
 > シリーズ全体については、以下のまとめブログで整理しています。
 >
-> → **「Ansible×TerraformをGitOpsで回す」〜Terraformプロバイダーを問わない構成管理の自動化〜 第3部まとめブログ：機密情報は「どこに置くか」だけでなく「どこに残るか」で設計する** **※近日公開予定**
+> → **[「Ansible×TerraformをGitOpsで回す」〜Terraformプロバイダーを問わない構成管理の自動化〜 第3部まとめブログ：機密情報は「どこに置くか」だけでなく「どこに残るか」で設計する](https://qiita.com/juehara-crypto/items/7010425bc10a45c3436f)**
 
 ---
 
@@ -2064,7 +2064,7 @@ AWS Secrets Managerのローテーションが、新しい値に`AWSPENDING`、�
 >
 > シリーズ全体については、以下のまとめブログで整理しています。
 >
-> → **「Ansible×TerraformをGitOpsで回す」〜Terraformプロバイダーを問わない構成管理の自動化〜 第3部まとめブログ：機密情報は「どこに置くか」だけでなく「どこに残るか」で設計する** **※近日公開予定**
+> → **[「Ansible×TerraformをGitOpsで回す」〜Terraformプロバイダーを問わない構成管理の自動化〜 第3部まとめブログ：機密情報は「どこに置くか」だけでなく「どこに残るか」で設計する](https://qiita.com/juehara-crypto/items/7010425bc10a45c3436f)**
 
 ---
 
