@@ -57,6 +57,8 @@ const { title, description, image = FallbackImage } = Astro.props;
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-2PWDSTLR6F');
+  if (location.hostname === 'juehara-crypto.github.io') {
+    gtag('js', new Date());
+    gtag('config', 'G-2PWDSTLR6F');
+  }
 </script>

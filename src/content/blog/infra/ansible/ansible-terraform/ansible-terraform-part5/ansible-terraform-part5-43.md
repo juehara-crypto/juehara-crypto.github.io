@@ -1,6 +1,6 @@
 ---
-title: '「AnsibleとTerraformの連携が壊れる理由はライフサイクルにあった」 第43回：`prevent_destroy`設定時におけるAnsibleプロビジョニングの詰まり'
-description: '誤破壊防止のための`prevent_destroy`設定が、リソースの破棄を伴う変更と衝突した際に`terraform apply`がエラーで停止し、デプロイパイプラインが詰まる構造を整理する。第42回の設定消失を防ぐ目的で`prevent_destroy`を設定すると、別の障害に置き換わるだけであることを実機で確認する。'
+title: '「AnsibleとTerraformの連携が壊れる理由はライフサイクルにあった」 第43回：`prevent_destroy = true`でterraform applyが止まる理由―Instance cannot be destroyedと、Ansibleプロビジョニングの詰まり'
+description: '`lifecycle`ブロックに`prevent_destroy = true`を書くと、リソースを破棄する計画が`Instance cannot be destroyed`のエラーで拒否される。誤破壊は防げるが、`replace_triggered_by`などによる再生成と衝突すると`terraform apply`が止まり、Ansibleの再プロビジョニングもCI/CDパイプラインも詰まる。設定の書き方、エラーの出方、設定を外して再開したときの挙動を実機で確認する。'
 pubDate: 2026-09-15
 category: 'infra'
 tags: ['Ansible', 'Terraform', 'lifecycle', 'prevent_destroy', 'replace_triggered_by']
